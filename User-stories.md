@@ -3,7 +3,7 @@
 * _As an_ Unauthenticated User _I want to_ be able to sign in _so that_ I can start using application and be identified by other users.
 
 **Authenticated User:**
-* _As an_ Authenticated User _I want to_ be able to create new project _so that_ I can create my project (become Project Manager) and control the project development process.
+* _As an_ Authenticated User _I want to_ be able to create new project _so that_ I can define my own project (become Project Manager) and control the project development process.
 
 **Project Manager:**
 * _As a_ Project Manager _I want to_ be able to add other users to my project _so that_ they become Project Participants and can start contributing to project development.
