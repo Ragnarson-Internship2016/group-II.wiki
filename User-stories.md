@@ -18,5 +18,3 @@
 * _As a_ Project Participant _I want to_ be able to join existing task _so that_ other project members can see that I am contributing to that task.
 * _As a_ Project Participant _I want to_ be able to mark joined task as done _so that_ other project members can see that the task is done.
 * _As a_ Project Participant _I want to_ be able to create new event _so that_ other project members can see that the new project event is planned and its' date.
-
-WIP
