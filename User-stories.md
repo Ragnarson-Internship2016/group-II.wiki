@@ -6,7 +6,7 @@
 * _As an_ Authenticated User _I want to_ be able to create new project _so that_ I can define my own project (become Project Manager) and control the project development process.
 
 **Project Manager:**
-* _As a_ Project Manager _I want to_ be able to add other users to my project _so that_ they become Project Participants and can start contributing to project development.
+* _As a_ Project Manager _I want to_ be able to add other users to my project _so that_ they become Project Participants and can start contributing to my project development.
 * _As a_ Project Manager _I want to_ be able to remove users from my project _so that_ they are no longer able to contribute to my project.
 * _As a_ Project Manager _I want to_ be able to delete my project _so that_ it doesn't display on my account if I changed my mind and no longer develop my project.
 * _As a_ Project Manager _I want to_ have abilities of Project Participant _so that_ I can take part in project development.
