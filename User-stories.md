@@ -4,6 +4,7 @@
 
 **Authenticated User:**
 * _As an_ Authenticated User _I want to_ be able to create new project _so that_ I can define my own project (become Project Manager) and control the project development process.
+* _As an_ Authenticated User _I want to_ be able to log out _so that_ I can close my current session and be sure that nobody uses my account on current device.
 
 **Project Manager:**
 * _As a_ Project Manager _I want to_ be able to add other users to my project _so that_ they become Project Participants and can start contributing to my project development.
